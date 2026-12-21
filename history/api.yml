@@ -1,7 +1,7 @@
 url: https://platform.simulusion.co/v0/health/api
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-21T13:12:25.300Z
+status: up
+code: 200
+responseTime: 716
+lastUpdated: 2026-12-21T21:23:57.010Z
 startTime: 2026-11-25T08:35:30.963Z
 generator: Upptime <https://github.com/upptime/upptime>
