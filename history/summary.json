@@ -22,12 +22,12 @@
     "url": "https://platform.simulusion.co/v0/health/signin",
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "sign-in",
-    "status": "up",
-    "uptime": "98.55%",
-    "uptimeDay": "65.19%",
-    "uptimeWeek": "94.73%",
-    "uptimeMonth": "98.55%",
-    "uptimeYear": "98.55%",
+    "status": "down",
+    "uptime": "98.49%",
+    "uptimeDay": "63.15%",
+    "uptimeWeek": "94.44%",
+    "uptimeMonth": "98.49%",
+    "uptimeYear": "98.49%",
     "time": 1037,
     "timeDay": 859,
     "timeWeek": 854,
@@ -36,7 +36,8 @@
     "dailyMinutesDown": {
       "2026-11-27": 28,
       "2026-12-17": 30,
-      "2026-12-21": 501
+      "2026-12-21": 501,
+      "2026-12-22": 29
     }
   },
   {
@@ -44,12 +45,12 @@
     "url": "https://platform.simulusion.co/",
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "web-app",
-    "status": "up",
-    "uptime": "98.59%",
-    "uptimeDay": "65.53%",
-    "uptimeWeek": "94.83%",
-    "uptimeMonth": "98.59%",
-    "uptimeYear": "98.59%",
+    "status": "down",
+    "uptime": "98.54%",
+    "uptimeDay": "63.82%",
+    "uptimeWeek": "94.58%",
+    "uptimeMonth": "98.54%",
+    "uptimeYear": "98.54%",
     "time": 993,
     "timeDay": 1118,
     "timeWeek": 1106,
@@ -58,7 +59,8 @@
     "dailyMinutesDown": {
       "2026-11-27": 24,
       "2026-12-17": 25,
-      "2026-12-21": 496
+      "2026-12-21": 496,
+      "2026-12-22": 25
     }
   },
   {
@@ -66,12 +68,12 @@
     "url": "https://platform.simulusion.co/v0/health/api",
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "api",
-    "status": "up",
-    "uptime": "98.63%",
-    "uptimeDay": "65.86%",
-    "uptimeWeek": "94.92%",
-    "uptimeMonth": "98.63%",
-    "uptimeYear": "98.63%",
+    "status": "down",
+    "uptime": "98.59%",
+    "uptimeDay": "64.50%",
+    "uptimeWeek": "94.73%",
+    "uptimeMonth": "98.59%",
+    "uptimeYear": "98.59%",
     "time": 690,
     "timeDay": 705,
     "timeWeek": 689,
@@ -80,7 +82,8 @@
     "dailyMinutesDown": {
       "2026-11-27": 19,
       "2026-12-17": 20,
-      "2026-12-21": 492
+      "2026-12-21": 492,
+      "2026-12-22": 20
     }
   },
   {
@@ -88,12 +91,12 @@
     "url": "https://platform.simulusion.co/v0/health/sessions",
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "hosted-sessions",
-    "status": "up",
-    "uptime": "98.67%",
-    "uptimeDay": "66.20%",
-    "uptimeWeek": "95.02%",
-    "uptimeMonth": "98.67%",
-    "uptimeYear": "98.67%",
+    "status": "down",
+    "uptime": "98.64%",
+    "uptimeDay": "65.17%",
+    "uptimeWeek": "94.87%",
+    "uptimeMonth": "98.64%",
+    "uptimeYear": "98.64%",
     "time": 1418,
     "timeDay": 912,
     "timeWeek": 950,
@@ -102,7 +105,8 @@
     "dailyMinutesDown": {
       "2026-11-27": 14,
       "2026-12-17": 15,
-      "2026-12-21": 487
+      "2026-12-21": 487,
+      "2026-12-22": 15
     }
   },
   {
@@ -110,12 +114,12 @@
     "url": "https://platform.simulusion.co/v0/health/recordings",
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "recordings",
-    "status": "up",
-    "uptime": "98.73%",
-    "uptimeDay": "66.53%",
-    "uptimeWeek": "95.22%",
-    "uptimeMonth": "98.73%",
-    "uptimeYear": "98.73%",
+    "status": "down",
+    "uptime": "98.71%",
+    "uptimeDay": "65.84%",
+    "uptimeWeek": "95.12%",
+    "uptimeMonth": "98.71%",
+    "uptimeYear": "98.71%",
     "time": 1868,
     "timeDay": 1452,
     "timeWeek": 1706,
@@ -123,7 +127,8 @@
     "timeYear": 1868,
     "dailyMinutesDown": {
       "2026-11-27": 9,
-      "2026-12-21": 482
+      "2026-12-21": 482,
+      "2026-12-22": 10
     }
   },
   {
@@ -131,10 +136,10 @@
     "url": "https://platform.simulusion.co/v0/health/machines",
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "gpu-machines",
-    "status": "up",
+    "status": "down",
     "uptime": "98.75%",
-    "uptimeDay": "66.87%",
-    "uptimeWeek": "95.27%",
+    "uptimeDay": "66.52%",
+    "uptimeWeek": "95.22%",
     "uptimeMonth": "98.75%",
     "uptimeYear": "98.75%",
     "time": 702,
@@ -144,7 +149,8 @@
     "timeYear": 702,
     "dailyMinutesDown": {
       "2026-11-27": 4,
-      "2026-12-21": 477
+      "2026-12-21": 477,
+      "2026-12-22": 5
     }
   },
   {
@@ -152,19 +158,20 @@
     "url": "https://platform.simulusion.co/v0/health/earth",
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "project-earth",
-    "status": "up",
-    "uptime": "98.78%",
-    "uptimeDay": "67.20%",
+    "status": "down",
+    "uptime": "98.79%",
+    "uptimeDay": "67.19%",
     "uptimeWeek": "95.31%",
-    "uptimeMonth": "98.78%",
-    "uptimeYear": "98.78%",
+    "uptimeMonth": "98.79%",
+    "uptimeYear": "98.79%",
     "time": 1963,
     "timeDay": 1782,
     "timeWeek": 1823,
     "timeMonth": 1963,
     "timeYear": 1963,
     "dailyMinutesDown": {
-      "2026-12-21": 472
+      "2026-12-21": 472,
+      "2026-12-22": 0
     }
   }
 ]
