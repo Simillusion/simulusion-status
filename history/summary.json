@@ -123,11 +123,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "recordings",
     "status": "up",
-    "uptime": "97.47%",
-    "uptimeDay": "99.27%",
-    "uptimeWeek": "92.63%",
-    "uptimeMonth": "97.20%",
-    "uptimeYear": "97.47%",
+    "uptime": "97.49%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "92.73%",
+    "uptimeMonth": "97.23%",
+    "uptimeYear": "97.49%",
     "time": 1761,
     "timeDay": 1493,
     "timeWeek": 1414,
@@ -137,8 +137,7 @@
       "2026-11-27": 9,
       "2026-12-21": 482,
       "2026-12-22": 430,
-      "2026-12-23": 303,
-      "2026-12-29": 10
+      "2026-12-23": 303
     }
   },
   {
@@ -147,11 +146,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "gpu-machines",
     "status": "up",
-    "uptime": "97.52%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "92.77%",
-    "uptimeMonth": "97.25%",
-    "uptimeYear": "97.52%",
+    "uptime": "97.53%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "92.83%",
+    "uptimeMonth": "97.26%",
+    "uptimeYear": "97.53%",
     "time": 696,
     "timeDay": 585,
     "timeWeek": 678,
@@ -161,8 +160,7 @@
       "2026-11-27": 4,
       "2026-12-21": 477,
       "2026-12-22": 425,
-      "2026-12-23": 298,
-      "2026-12-29": 6
+      "2026-12-23": 298
     }
   },
   {
@@ -171,11 +169,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/platform.simulusion.co.ico",
     "slug": "project-earth",
     "status": "up",
-    "uptime": "97.56%",
-    "uptimeDay": "99.94%",
+    "uptime": "97.57%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "92.92%",
     "uptimeMonth": "97.29%",
-    "uptimeYear": "97.56%",
+    "uptimeYear": "97.57%",
     "time": 1895,
     "timeDay": 593,
     "timeWeek": 1675,
@@ -184,8 +182,7 @@
     "dailyMinutesDown": {
       "2026-12-21": 472,
       "2026-12-22": 420,
-      "2026-12-23": 293,
-      "2026-12-29": 1
+      "2026-12-23": 293
     }
   }
 ]
